@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "857520942227",
+    "project_id": "family-fridge-d9662",
+    "storage_bucket": "family-fridge-d9662.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:857520942227:android:646a2bd29a3872cdc8f166",
+        "android_client_info": {
+          "package_name": "com.example.familyfridge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaEuNuG77KM2qSTgHq7YLElaJMKKQK2Zw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

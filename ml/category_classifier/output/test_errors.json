@@ -1,0 +1,202 @@
+{
+  "total": 70,
+  "errors_count": 28,
+  "errors": [
+    {
+      "name": "Печенье сахарное",
+      "actual": "Сладкое",
+      "predicted": "Десерты",
+      "correct": false,
+      "confidence": 0.393501195037401
+    },
+    {
+      "name": "Сибас на гриль",
+      "actual": "Рыба",
+      "predicted": "Мясо",
+      "correct": false,
+      "confidence": 0.18701273727172174
+    },
+    {
+      "name": "Крабовые палочки",
+      "actual": "Морепродукты",
+      "predicted": "Выпечка",
+      "correct": false,
+      "confidence": 0.32803504239380293
+    },
+    {
+      "name": "Печенье овсяное домашнее",
+      "actual": "Выпечка",
+      "predicted": "Десерты",
+      "correct": false,
+      "confidence": 0.36249270889909463
+    },
+    {
+      "name": "Булгур",
+      "actual": "Крупы",
+      "predicted": "Выпечка",
+      "correct": false,
+      "confidence": 0.13515708418982716
+    },
+    {
+      "name": "Тыква мускатная",
+      "actual": "Овощи",
+      "predicted": "Соусы",
+      "correct": false,
+      "confidence": 0.11414979782121783
+    },
+    {
+      "name": "Салат айсберг",
+      "actual": "Овощи",
+      "predicted": "Морепродукты",
+      "correct": false,
+      "confidence": 0.27666526608931225
+    },
+    {
+      "name": "Пастила яблочная",
+      "actual": "Десерты",
+      "predicted": "Напитки",
+      "correct": false,
+      "confidence": 0.12265807507901408
+    },
+    {
+      "name": "Фокачча с розмарином",
+      "actual": "Выпечка",
+      "predicted": "Фрукты",
+      "correct": false,
+      "confidence": 0.11871493983322544
+    },
+    {
+      "name": "Семга слабосоленая",
+      "actual": "Рыба",
+      "predicted": "Овощи",
+      "correct": false,
+      "confidence": 0.10045563519027965
+    },
+    {
+      "name": "Чеснок свежий",
+      "actual": "Овощи",
+      "predicted": "Рыба",
+      "correct": false,
+      "confidence": 0.5694886064176462
+    },
+    {
+      "name": "Овсянка быстрорастворимая",
+      "actual": "Крупы",
+      "predicted": "Напитки",
+      "correct": false,
+      "confidence": 0.23060427516136067
+    },
+    {
+      "name": "Панна котта",
+      "actual": "Десерты",
+      "predicted": "Другое",
+      "correct": false,
+      "confidence": 0.11211361208792466
+    },
+    {
+      "name": "Кефир 2.5% классический",
+      "actual": "Молочные",
+      "predicted": "Десерты",
+      "correct": false,
+      "confidence": 0.30275803042558647
+    },
+    {
+      "name": "Огурцы свежие тепличные",
+      "actual": "Овощи",
+      "predicted": "Фрукты",
+      "correct": false,
+      "confidence": 0.2930844753427336
+    },
+    {
+      "name": "Пряники имбирные",
+      "actual": "Десерты",
+      "predicted": "Выпечка",
+      "correct": false,
+      "confidence": 0.1963625233799566
+    },
+    {
+      "name": "Сосиски молочные",
+      "actual": "Мясо",
+      "predicted": "Сладкое",
+      "correct": false,
+      "confidence": 0.19456776579025334
+    },
+    {
+      "name": "Халва подсолнечная",
+      "actual": "Десерты",
+      "predicted": "Крупы",
+      "correct": false,
+      "confidence": 0.1521383521401343
+    },
+    {
+      "name": "Ванилин",
+      "actual": "Другое",
+      "predicted": "Десерты",
+      "correct": false,
+      "confidence": 0.1532577676450446
+    },
+    {
+      "name": "Морс клюквенный",
+      "actual": "Напитки",
+      "predicted": "Морепродукты",
+      "correct": false,
+      "confidence": 0.20206096265446238
+    },
+    {
+      "name": "Сливки 33% жирные",
+      "actual": "Молочные",
+      "predicted": "Фрукты",
+      "correct": false,
+      "confidence": 0.14025618871694462
+    },
+    {
+      "name": "Сухари ржаные",
+      "actual": "Выпечка",
+      "predicted": "Другое",
+      "correct": false,
+      "confidence": 0.11299395767602767
+    },
+    {
+      "name": "Оливки без косточек",
+      "actual": "Другое",
+      "predicted": "Сладкое",
+      "correct": false,
+      "confidence": 0.2501579758095831
+    },
+    {
+      "name": "Арбуз без косточек",
+      "actual": "Фрукты",
+      "predicted": "Сладкое",
+      "correct": false,
+      "confidence": 0.2764833011123141
+    },
+    {
+      "name": "Финики сушеные",
+      "actual": "Сладкое",
+      "predicted": "Другое",
+      "correct": false,
+      "confidence": 0.1613171185757386
+    },
+    {
+      "name": "Манго спелое",
+      "actual": "Фрукты",
+      "predicted": "Крупы",
+      "correct": false,
+      "confidence": 0.1208059898991374
+    },
+    {
+      "name": "Зефир в шоколаде",
+      "actual": "Сладкое",
+      "predicted": "Десерты",
+      "correct": false,
+      "confidence": 0.7294898625355609
+    },
+    {
+      "name": "Сайра в масле",
+      "actual": "Рыба",
+      "predicted": "Морепродукты",
+      "correct": false,
+      "confidence": 0.10798773696200573
+    }
+  ]
+}

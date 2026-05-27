@@ -1,0 +1,49 @@
+{
+  "best_model": "LogisticRegression (tuned)",
+  "train_size": 280,
+  "test_size": 70,
+  "tuning": {
+    "best_params": {
+      "clf__C": 10
+    },
+    "best_cv_f1_macro": 0.4852793238507524
+  },
+  "comparison": [
+    {
+      "model": "LogisticRegression (tuned)",
+      "accuracy": 0.6,
+      "precision_macro": 0.6146258503401362,
+      "recall_macro": 0.6,
+      "f1_macro": 0.5936765615337044,
+      "f1_weighted": 0.5936765615337044,
+      "cv_f1_macro_mean": 0.4852793238507524,
+      "cv_f1_macro_std": 0.0,
+      "best_params": {
+        "clf__C": 10
+      }
+    },
+    {
+      "model": "LinearSVC",
+      "accuracy": 0.6,
+      "precision_macro": 0.601530612244898,
+      "recall_macro": 0.6,
+      "f1_macro": 0.5903215831787261,
+      "f1_weighted": 0.5903215831787261,
+      "cv_f1_macro_mean": 0.4943733250876107,
+      "cv_f1_macro_std": 0.0711741215087692
+    }
+  ],
+  "best": {
+    "model": "LogisticRegression (tuned)",
+    "accuracy": 0.6,
+    "precision_macro": 0.6146258503401362,
+    "recall_macro": 0.6,
+    "f1_macro": 0.5936765615337044,
+    "f1_weighted": 0.5936765615337044,
+    "cv_f1_macro_mean": 0.4852793238507524,
+    "cv_f1_macro_std": 0.0,
+    "best_params": {
+      "clf__C": 10
+    }
+  }
+}
